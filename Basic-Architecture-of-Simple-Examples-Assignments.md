@@ -1,0 +1,5 @@
+To maintain the semantics of the examples, data structures that should be available to all parts of the program are put in the class GlobalProgramState as member variables declares as public and static. Further, this class contains the main function that starts the program. For example, see [Producer/Consumer](https://github.com/JonasMikaelMellin/ConcurrentProgrammingExamplesInJava/blob/master/IT325G/src/se/his/iit/it325g/producerConsumerBoundedBuffer/GlobalProgramState.java)
+
+In the examples, the default thread interface is hidden in the class AndrewsProcess that requires people to implement their multithreaded programs using the Runnable interface rather than extending the Thread class. The rationale is to force students to employ Runnable interface and to hide away details that are not addressed in the course. 
+
+Further, to simplify startup, a factory method andrewsProcessFactory that takes an array of RunnableSpecification starts the threads. 
